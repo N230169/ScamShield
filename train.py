@@ -6,7 +6,7 @@ import nltk
 from nltk.corpus import stopwords
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.model_selection import train_test_split
-df=pd.read_csv(r"C:\Users\Pujitha\OneDrive\Documents\MyML\Classification_Project\data\spam.csv",encoding="latin-1")
+df=pd.read_csv("data\spam.csv",encoding="latin-1")
 
 '''
 print(df.head())
@@ -247,4 +247,4 @@ print(cm)
 
 #MODEL SAVING .pkl extension
 import joblib
-joblib.dump(best_model, "Classification_Project/models/scamshield_model.pkl")
+joblib.dump(best_model, "models/scamshield_model.pkl")
