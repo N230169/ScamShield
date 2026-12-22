@@ -77,7 +77,7 @@ ScamShield/
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/N230169/ScamShield/
 ```
 
 **2. Navigate to the project folder**
